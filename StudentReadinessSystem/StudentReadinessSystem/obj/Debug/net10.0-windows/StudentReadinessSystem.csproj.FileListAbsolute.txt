@@ -1,0 +1,16 @@
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\bin\Debug\net10.0-windows\StudentReadinessSystem.exe
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\bin\Debug\net10.0-windows\StudentReadinessSystem.deps.json
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\bin\Debug\net10.0-windows\StudentReadinessSystem.runtimeconfig.json
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\bin\Debug\net10.0-windows\StudentReadinessSystem.dll
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\bin\Debug\net10.0-windows\StudentReadinessSystem.pdb
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.Form1.resources
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.csproj.GenerateResource.cache
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.AssemblyInfoInputs.cache
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.AssemblyInfo.cs
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.csproj.CoreCompileInputs.cache
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.dll
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\refint\StudentReadinessSystem.dll
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.pdb
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\StudentReadinessSystem.genruntimeconfig.cache
+C:\Users\rache\Documents\Class Stuff\SDT621\Assignments\Week 1- Industrial project 24-04\StudentReadinessSystem\StudentReadinessSystem\obj\Debug\net10.0-windows\ref\StudentReadinessSystem.dll
